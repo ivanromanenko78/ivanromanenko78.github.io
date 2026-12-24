@@ -32,7 +32,7 @@
 .facts{border:1px solid var(--line);border-left:4px solid #dfa33b}.hero .eyebrow{border:1px solid #d6bd8b;color:var(--ink)}.service .tag{color:#236f52}.price-note{border-left-color:#dfa33b}.service .copy .btn{box-shadow:0 4px 14px #236f5212}.hero img{object-position:center}</style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#">Clima<span>Pro</span></a><nav aria-label="Navegação principal"><a href="#servicos">Serviços</a><a href="#como">Como funciona</a><a href="#pedido">Proposta</a><a href="#perguntas">Perguntas</a></nav><div class="contact"><a class="phone" href="tel:+351967901942">+351 967 901 942</a><a class="btn" href="#pedido">WhatsApp</a></div></div></header>
+<header><div class="wrap nav"><a class="brand" href="#">Clima<span>Pro</span></a><nav aria-label="Navegação principal"><a href="#servicos">Serviços</a><a href="#como">Como funciona</a><a href="#pedido">Proposta</a><a href="#perguntas">Perguntas</a></nav><div class="contact"><a class="phone" href="tel:+351961275593">+351 961 275 593</a><a class="btn" href="#pedido">WhatsApp</a></div></div></header>
 <main>
 <section class="wrap hero">
 <div><div class="eyebrow">Grande Lisboa · Serviços para a casa</div><h1>Mais conforto. Menos preocupações em casa.</h1><p class="lead">Uma torneira a pingar, um radiador que não aquece ou um espaço que precisa de climatização? Conte-nos o problema. A <strong>ClimaPro</strong> recebe pedidos de canalização, aquecimento e instalação de ar condicionado na Grande Lisboa.</p><div class="highlights"><span>Canalização</span><span>Aquecimento</span><span>Ar condicionado</span></div><a class="btn" href="#pedido">Pedir proposta</a><p class="small">Sem compromisso. Só envia o pedido quando confirmar no WhatsApp.</p></div>
@@ -73,7 +73,7 @@
 <details><summary>Quando pode ser realizado o trabalho?</summary><p>A data será combinada de acordo com a disponibilidade e as condições do trabalho. O envio de um pedido não confirma uma marcação.</p></details>
 </section>
 <section class="wrap block" id="privacidade"><h2>Privacidade</h2><p>A mensagem é preparada no seu navegador. Depois de a enviar pelo WhatsApp, os dados são recebidos pelo contacto ClimaPro e utilizados para responder ao pedido, preparar a proposta e organizar o serviço. Pode solicitar o acesso, a retificação ou a eliminação dos dados através do telefone indicado no rodapé. O WhatsApp aplica a sua própria política de privacidade.</p><p class="small">Identificação do responsável e prazo de conservação ainda por confirmar.</p></section>
-</main><footer><div class="wrap"><div class="brand">Clima<span>Pro</span></div><p>Canalização · Aquecimento · Instalação de ar condicionado · Grande Lisboa</p><p><a href="tel:+351967901942">+351 967 901 942</a> · <a href="#privacidade">Privacidade</a> · <a href="https://www.facebook.com/profile.php?id=61597758131214" target="_blank" rel="noopener noreferrer">Facebook</a></p></div></footer><a class="btn mobile" href="#pedido">Pedir proposta</a>
+</main><footer><div class="wrap"><div class="brand">Clima<span>Pro</span></div><p>Canalização · Aquecimento · Instalação de ar condicionado · Grande Lisboa</p><p><a href="tel:+351961275593">+351 961 275 593</a> · <a href="#privacidade">Privacidade</a> · <a href="https://www.facebook.com/profile.php?id=61597758131214" target="_blank" rel="noopener noreferrer">Facebook</a></p></div></footer><a class="btn mobile" href="#pedido">Pedir proposta</a>
 <script>
 'use strict';
 const form=document.querySelector('#lead');const steps=Array.from(form.querySelectorAll('fieldset'));let current=0;const service=document.querySelector('#service');
@@ -98,7 +98,7 @@ form.addEventListener('submit',event=>{
   Object.assign(fields,{date:'Data',extra:'Detalhes'});
   const lines=['Olá! Gostaria de pedir uma proposta de serviço.'];
   Object.entries(fields).forEach(([id,label])=>{const value=document.getElementById(id).value.trim();if(value)lines.push(label+': '+value)});
-  const url='https://wa.me/351967901942?text='+encodeURIComponent(lines.join('\n'));
+  const url='https://wa.me/351961275593?text='+encodeURIComponent(lines.join('\n'));
   const fallback=document.querySelector('#fallback');fallback.href=url;fallback.hidden=false;
   document.querySelector('#status').textContent='Se o WhatsApp não abrir, utilize a ligação acima.';location.assign(url);
 });show(0);
